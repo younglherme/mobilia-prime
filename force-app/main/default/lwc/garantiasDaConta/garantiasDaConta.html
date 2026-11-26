@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title={titulo} icon-name="custom:custom18">
+        <div class="slds-p-horizontal_small">
+            <template lwc:if={erro}>
+                <p class="slds-text-color_error">{erro}</p>
+            </template>
+            <template lwc:elseif={temGarantias}>
+                <ul class="slds-has-dividers_bottom-space">
+                    <template for:each={garantias} for:item="g">
+                        <li key={g.id} class="slds-item">
+                            <div class="slds-grid slds-grid_align-spread">
+                                <a data-id={g.id} onclick={abrir}>{g.nome}</a>
+                                <span class={g.classeSelo}>{g.status}</span>
+                            </div>
+                            <p class="slds-text-body_small slds-text-color_weak">
+                                {g.cobertura} · {g.textoDias} · Casos abertos: {g.casosAbertos}
+                            </p>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+            <template lwc:else>
+                <p>Este cliente ainda não tem garantias.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,22 @@
+.selo {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.selo-verde {
+    background: #2e844a;
+    color: #ffffff;
+}
+
+.selo-amarelo {
+    background: #fe9339;
+    color: #1a1a1a;
+}
+
+.selo-vermelho {
+    background: #ba0517;
+    color: #ffffff;
+}
